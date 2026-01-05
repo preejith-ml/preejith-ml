@@ -16,4 +16,5 @@
 - Loan Approval Prediction
 
 ### 📫 Connect with me
-- LinkedIn: https://www.linkedin.com/in/preejith-sf-841b70348?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B7Kh0lAmBR1%2Bm18LEliWQFg%3D%3D
+- LinkedIn: https://www.linkedin.com/in/preejith-sf-841b70348
+
