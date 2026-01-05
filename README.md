@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi 👋 I'm Preejith
 
-<!--
-**preejith-ml/preejith-ml** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Junior Machine Learning Engineer  
+📍 Kerala, India  
 
-Here are some ideas to get you started:
+### 🔧 Skills
+- Python
+- NumPy, Pandas
+- Scikit-learn
+- Data Analysis & Visualization
+- Machine Learning (Beginner)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projects (coming soon)
+- House Price Prediction
+- Spam Email Classifier
+- Loan Approval Prediction
+
+### 📫 Connect with me
+- LinkedIn: (will add soon)
